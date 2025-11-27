@@ -17,7 +17,7 @@ function HomeStackScreen() {
   return (
     <Stack.Navigator
       screenOptions={{
-        headerStyle: { backgroundColor: "#3b82f6" },
+        headerStyle: { backgroundColor: "#5ecc62" },
         headerTintColor: "#fff",
         headerTitleStyle: { fontWeight: "bold" },
       }}
@@ -33,7 +33,7 @@ export default function App() {
     <NavigationContainer>
       <Tab.Navigator
         screenOptions={{
-          tabBarActiveTintColor: "#3b82f6",
+          tabBarActiveTintColor: "#5ecc62",
           tabBarInactiveTintColor: "#9ca3af",
           tabBarStyle: {
             backgroundColor: "#fff",
@@ -54,7 +54,7 @@ export default function App() {
             headerShown: false, // ซ่อน Header ของ Tab (เพราะเรามี Header ของ Stack แล้ว)
             tabBarIcon: ({ color, size }) => (
               // ใช้ Text ธรรมดาแทน Icon ชั่วคราว
-              <span style={{ fontSize: size, color }}>Home-icons</span>
+              <span style={{ fontSize: size, color }}>🏠 Home</span>
             ),
           }}
         />
@@ -66,7 +66,7 @@ export default function App() {
             headerTitle: "Cart",
             tabBarIcon: ({ color, size }) => (
               // ใช้ Text ธรรมดาแทน Icon ชั่วคราว
-              <span style={{ fontSize: size, color }}>Cart-icons</span>
+              <span style={{ fontSize: size, color }}>🛒 Cart</span>
             ),
           }}
         />
@@ -78,7 +78,7 @@ export default function App() {
             headerTitle: "Profile",
             tabBarIcon: ({ color, size }) => (
               // ใช้ Text ธรรมดาแทน Icon ชั่วคราว
-              <span style={{ fontSize: size, color }}>Profile-icons</span>
+              <span style={{ fontSize: size, color }}>👤 Profile</span>
             ),
           }}
         />

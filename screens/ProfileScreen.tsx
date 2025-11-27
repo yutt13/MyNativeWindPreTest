@@ -7,10 +7,10 @@ const ProfileScreen = () => {
   // เตรียม State สำหรับรับข้อมูล (แยก field ตามที่คุณต้องการ)
   const [user, setUser] = useState({
     username: 'loading_user',
-    firstName: 'สมชาย',
-    lastName: 'ใจดี',
-    email: 'somchai.design@email.com',
-    image: null, // ถ้ามี url ใส่ string ได้เลย เช่น 'https://i.pravatar.cc/300'
+    firstName: 'ยุทธนา',
+    lastName: 'จิตพานิช',
+    email: 'yutthanaa13@email.com',
+    image: 'https://scontent.fbkk29-8.fna.fbcdn.net/v/t39.30808-6/481899994_3831383863749305_8032495754406243494_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEBceowF7JxrgdgFsyXyLp5bTNjLTp1bgltM2MtOnVuCQNK-Z3sCrdo1l13k6CklCRNcuHHWjKqBiDpvv7O705X&_nc_ohc=XXLaFC-LtsgQ7kNvwHiPsHF&_nc_oc=AdnsWn3Lrl2t8xtiFjyF9LLeiSy5-HXtu8tl4uoTt7beii7I6zfq_vgQbUaDw8lbeSI&_nc_zt=23&_nc_ht=scontent.fbkk29-8.fna&_nc_gid=qiCow9WFegTdOvsciDWfCg&oh=00_AfiZAy61LYO1mshD_fAnXBtI74vYHRk3PgIs5jafAgtPHA&oe=692E41D5', // ถ้ามี url ใส่ string ได้เลย เช่น 'https://i.pravatar.cc/300'
   });
 
   return (
